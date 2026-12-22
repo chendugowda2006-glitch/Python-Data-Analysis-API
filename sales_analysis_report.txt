@@ -1,0 +1,28 @@
+
+PYTHON DATA ANALYSIS REPORT
+
+Project: Sales Data Analysis and API Insights
+
+1. Total Sales: Rs. 755000
+
+2. Average Sales: Rs. 75500.00
+
+3. Maximum Sales: Rs. 150000
+
+4. Minimum Sales: Rs. 30000
+
+5. Best Selling Product: Laptop
+
+6. Total API Users: 10
+
+7. Dataset Records: 10
+
+8. Data Cleaning:
+Missing values and duplicate records
+were checked and cleaned.
+
+Conclusion:
+The project successfully demonstrates
+data loading, cleaning, analysis,
+visualisation and REST API integration
+using Python libraries.
